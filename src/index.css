@@ -1,0 +1,12 @@
+body {
+  font-family: sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+table {
+  border: 1px solid #ccc;
+}
+th, td {
+  text-align: left;
+}
